@@ -1,0 +1,56 @@
+
+
+Use Case Diagrams
+
+Use Case Diagrams are visual representations in the Unified Modeling Language (UML) that depict the interactions between system actors (users or external systems) and the use cases (functionality) that the system provides. They serve as a high-level overview of system requirements and help bridge the communication gap between stakeholders and development teams.
+
+Benefits of Use Case Diagrams:
+
+· Clear System Scope: Define what the system will and won't do
+· Stakeholder Communication: Provide non-technical stakeholders with an understandable system overview
+· Requirement Validation: Help identify missing or redundant requirements early
+· Development Guidance: Serve as input for creating user stories and test cases
+· Actor Identification: Ensure all user roles and external systems are accounted for
+
+Booking System Use Case Diagram
+
+alx-booking-uc.png
+
+Actors in the Booking System:
+
+1. Guest - Unregistered users who can browse and search for rooms
+2. Registered User - Authenticated users who can make and manage bookings
+3. Administrator - System administrators with full access to manage the platform
+4. Payment Gateway - External system for processing payments
+
+Use Cases Description:
+
+Guest Functions:
+
+· Search Rooms: Filter available rooms by date, price, and amenities
+· View Room Details: Access comprehensive room information and photos
+· Register Account: Create a new user account in the system
+
+Registered User Functions (includes all Guest functions plus):
+
+· Login: Authenticate into the system
+· Make Booking: Reserve available rooms with selected dates
+· Modify Booking: Change booking details (dates, room type)
+· Cancel Booking: Cancel existing reservations according to policy
+· Process Payment: Complete financial transactions for bookings
+
+Administrator Functions:
+
+· Manage Rooms: Add, edit, or remove rooms from inventory
+· Manage Users: Handle user accounts and permissions
+· View Reports: Access booking analytics and financial reports
+· Manage Bookings: Oversee and modify all system bookings
+
+Key Relationships:
+
+· Inheritance: Registered User inherits all Guest capabilities
+· Association: Direct interactions between actors and use cases
+· Include: "Process Payment" is included in "Make Booking"
+· Extend: Additional functionality that may be conditionally executed
+
+This use case diagram provides a comprehensive visual representation of the booking system's functionality and serves as a foundation for detailed requirement specifications and development planning.
